@@ -1,5 +1,7 @@
 package com.spring.rest.service;
 
+import java.util.List;
+
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
@@ -17,5 +19,7 @@ public class StudentService {
 		return savedStudent;
 	}
 
-	
+	public List<Student> getAllStudents() {
+	    return studentRepository.findAll();
+	}
 }
